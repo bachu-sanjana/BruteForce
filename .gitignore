@@ -1,0 +1,30 @@
+# Organiser dataset, local artefacts, environments, and secrets
+data/
+models/
+.env
+.env.*
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Local organiser files placed in workspace root (kept out of git clone zip)
+H2_Discharge_Summary_to_Care_Plan/
+problem statement.txt.txt
+prototype guidelines.txt.txt
+
+# Local evaluation outputs and runtime storage
+dev_predictions.jsonl
+score.json
+FULL_CODE/backend/storage/
+FULL_CODE/frontend/dist/
+*.tsbuildinfo
+*.db
+*.sqlite3
+
+# IMPORTANT: submission/H2_predictions.jsonl must NOT be ignored
+!submission/
+!submission/H2_predictions.jsonl
