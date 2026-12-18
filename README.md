@@ -1,40 +1,33 @@
 # ZENITH'26 – HC-02
 
-## H2: Discharge Summary to Patient-Understandable Care Plan
 
-A clinician-assisting application that transforms hospital discharge summaries into structured, patient-friendly care plans in English and Telugu.
+ZENITH'26 – HC-02 (H2): Discharge Summary to Patient-Understandable Care Plan
 
-The platform helps healthcare teams review medication instructions, understand follow-up requirements, communicate discharge guidance, and prepare patient-facing care sheets.
+We built this clinician-assisting web application to turn hospital discharge summaries into clear, structured care plans in both English and Telugu. It helps hospital staff review medication schedules, check follow-up requirements, communicate discharge guidance, and prepare easy-to-read care sheets for patients. Because this tool only assists clinical staff and never replaces a doctor's or pharmacist's judgement, every generated care plan must be reviewed and approved by authorised medical personnel before it reaches a patient.
 
-**The system is designed to support clinical staff. It does not replace a doctor's or pharmacist's judgement. All generated care plans must be reviewed and approved by authorised healthcare personnel before being given to patients.**
+1. Project Overview
 
----
+Hospital discharge summaries are usually packed with clinical shorthand, medical jargon, and abbreviations that are hard for patients and families to follow at home. Our workflow takes those raw summaries and breaks them down into practical, readable care instructions.
 
-## 1. Project Overview
+What It Does
 
-Hospital discharge summaries often contain medical terminology, abbreviations, medication shorthand, and instructions that can be difficult for patients to understand.
-
-This project provides a workflow for converting discharge information into more accessible care instructions.
-
-### Main capabilities
-
-- Discharge summary intake and processing.
-- Structured medication extraction.
-- Patient-friendly care-plan generation.
-- English and Telugu care-plan support.
-- Faithfulness checks to help prevent unsupported medication or instruction changes.
-- Clinician and pharmacist review workflows.
-- OCR support for uploaded documents and images.
-- Patient-facing audio assistance.
-- Printable A4 care sheets.
-- QR-based access to patient care information.
-- Backend API and interactive web application.
+• Discharge summary intake and processing: Accepts raw discharge text, digital PDFs, or scanned images for extraction.
+• Structured medication extraction: Pulls out drug names, dosages, frequencies, durations, and stop instructions into a clean format.
+• Patient-friendly care-plan generation: Organises complex clinical notes into clear daily steps patients can follow.
+• English and Telugu care-plan support: Generates side-by-side or language-specific guidance in English and Telugu.
+• Faithfulness checks: Verifies extracted details against the source summary to prevent unsupported changes to medications or instructions.
+• Clinician and pharmacist review workflows: Requires authorised PIN-based sign-off before a care plan is finalised for patient use.
+• OCR support: Extracts text from uploaded documents and images using PDF parsing and optical character recognition.
+• Patient-facing audio assistance: Reads care instructions aloud in English and Telugu for patients who prefer listening over reading.
+• Printable A4 care sheets: Formats the approved plan into a clean A4 fridge sheet ready to print.
+• QR-based access: Generates QR codes so patients or caregivers can quickly pull up their care instructions.
+• QR-to-audio playback: Lets patients scan the QR code on their care sheet to immediately listen to spoken guidance explaining their doses, timing, and care instructions.
+• Backend API and web interface: Connects a FastAPI backend to an interactive React and TypeScript frontend.
 
 
 ## Technology Stack
 
 | Layer | Technologies |
-| :--- | :--- |
 | **Frontend** | React, TypeScript, Vite |
 | **Backend** | Python, FastAPI |
 | **Care-plan engine** | Python, structured extraction and validation |
@@ -49,7 +42,7 @@ This project provides a workflow for converting discharge information into more 
 The submitted repository follows the required organiser structure.
 
 ```text
-teamID_H2/
+ZE2K26331_H2/
 │
 ├── README.md
 ├── .gitignore
