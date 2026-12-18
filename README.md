@@ -119,7 +119,7 @@ No separately downloaded machine-learning model weights are required by the curr
 Clone the repository:
 
 ```bash
-git clone https://github.com/bachu-sanjana/BruteForce
+git clone https://github.com/bachu-sanjana/BruteForce.git ZE2K26331_H2
 ```
 
 Navigate into the project:
